@@ -2,6 +2,9 @@
 *.sketch
 *.fig
 *.xd
+/design/
+preview.jpg
+README-template.md
 
 # Dependencies
 /node_modules
