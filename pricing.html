@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+		<link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
+		<link rel="stylesheet" href="./css/pricing.css">
+		<link rel="stylesheet" href="./css/main.css">
+		<script defer src="./scripts/script.js"></script>
+		<script defer src="./scripts/pricing.js"></script>
+
+		<title>Frontend Mentor | Photosnap Website Challenge</title>
+	</head>
+	<body>
+
+		<header class="header-wrapper">
+			<div class="header-content">
+				<a href="index.html">
+					<img src="./assets/shared/desktop/logo.svg" alt="Logo" class="logo">
+				</a>
+				<img src="./assets/shared/mobile/menu.svg" alt="Menu" class="menu-icon">
+				<img src="./assets/shared/mobile/close.svg" alt="Close" class="close-icon">
+			</div>
+
+			<nav class="nav">
+				<ul>
+					<li><a href="stories.html">Stories</a></li>
+					<li><a href="features.html">Features</a></li>
+					<li><a href="pricing.html" class="active-link">Pricing</a></li>
+				</ul>
+				<div class="divider"></div>
+				<a href="#" class="get-invite-button">Get an invite</a>
+			</nav>
+		</header>
+
+		<main class="main-pricing">
+			<section class="feature feature--hero feature--reverse">
+				<div class="feature__image">
+					<picture>
+						<source media="(min-width: 1440px)" srcset="./assets/pricing/desktop/hero.jpg">
+						<source media="(min-width: 768px)" srcset="./assets/pricing/tablet/hero.jpg">
+						<img src="./assets/pricing/mobile/hero.jpg" alt="Pricing hero image">
+					</picture>
+				</div>
+				<div class="feature__content feature__content--dark">
+					<div class="feature__gradient-bar"></div>
+					<h1>Pricing</h1>
+					<p>Create and share your stories. Photosnap is a platform for photographers
+						and visual storytellers. It's the simple way to create and share your photos.</p>
+				</div>
+			</section>
+
+			<section class="pricing">
+				<div class="pricing__toggle">
+					<span class="pricing__toggle-label pricing__toggle-label--monthly">Monthly</span>
+					<label class="pricing__switch">
+						<input type="checkbox" class="pricing__switch-input" checked>
+						<span class="pricing__switch-track"></span>
+					</label>
+					<span class="pricing__toggle-label pricing__toggle-label--yearly bold">Yearly</span>
+				</div>
+			</section>
+
+			<section class="pricing-cards pricing-cards--yearly">
+				<article class="pricing-card pricing-card--basic">
+					<h2 class="pricing-card__title">Basic</h2>
+					<p class="pricing-card__text">Includes basic usage of our platform. Recommended for new and aspiring photographers.</p>
+					<p class="pricing-card__price pricing-card__price--monthly">
+						<span class="pricing-card__amount">$19.00</span>
+						<span class="pricing-card__period">/ month</span>
+					</p>
+					<p class="pricing-card__price pricing-card__price--yearly">
+						<span class="pricing-card__amount">$190.00</span>
+						<span class="pricing-card__period">/ year</span>
+					</p>
+					<a href="#" class="pricing-card__cta">Pick Plan</a>
+				</article>
+
+				<article class="pricing-card pricing-card--pro pricing-card--featured">
+					<div class="pricing-card__gradient-bar"></div>
+					<h2 class="pricing-card__title">Pro</h2>
+					<p class="pricing-card__text">More advanced features available. Recommended for photography veterans and professionals.</p>
+					<p class="pricing-card__price pricing-card__price--monthly">
+						<span class="pricing-card__amount">$39.00</span>
+						<span class="pricing-card__period">/ month</span>
+					</p>
+					<p class="pricing-card__price pricing-card__price--yearly">
+						<span class="pricing-card__amount">$390.00</span>
+						<span class="pricing-card__period">/ year</span>
+					</p>
+					<a href="#" class="pricing-card__cta">Pick Plan</a>
+				</article>
+
+				<article class="pricing-card pricing-card--business">
+					<h2 class="pricing-card__title">Business</h2>
+					<p class="pricing-card__text">Additional features available such as more detailed metrics. Recommended for business owners.</p>
+					<p class="pricing-card__price pricing-card__price--monthly">
+						<span class="pricing-card__amount">$99.00</span>
+						<span class="pricing-card__period">/ month</span>
+					</p>
+					<p class="pricing-card__price pricing-card__price--yearly">
+						<span class="pricing-card__amount">$990.00</span>
+						<span class="pricing-card__period">/ year</span>
+					</p>
+					<a href="#" class="pricing-card__cta">Pick Plan</a>
+				</article>
+			</section>
+
+			<section class="compare">
+				<h2 class="compare__title">The Features</h2>
+				<table class="compare__table">
+					<thead>
+						<tr>
+							<th></th>
+							<th class="compare__plan">Basic</th>
+							<th class="compare__plan">Pro</th>
+							<th class="compare__plan">Business</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td class="compare__feature">Unlimited Story Posting</td>
+							<td><span class="compare__check"><img src="./assets/pricing/desktop/check.svg" alt="" class="compare__icon" aria-hidden="true"></span></td>
+							<td><span class="compare__check"><img src="./assets/pricing/desktop/check.svg" alt="" class="compare__icon" aria-hidden="true"></span></td>
+							<td><span class="compare__check"><img src="./assets/pricing/desktop/check.svg" alt="" class="compare__icon" aria-hidden="true"></span></td>
+						</tr>
+						<tr>
+							<td class="compare__feature">Unlimited Photo Upload</td>
+							<td><span class="compare__dash">–</span></td>
+							<td><span class="compare__check"><img src="./assets/pricing/desktop/check.svg" alt="" class="compare__icon" aria-hidden="true"></span></td>
+							<td><span class="compare__check"><img src="./assets/pricing/desktop/check.svg" alt="" class="compare__icon" aria-hidden="true"></span></td>
+						</tr>
+						<tr>
+							<td class="compare__feature">Embedding Custom Content</td>
+							<td><span class="compare__dash">–</span></td>
+							<td><span class="compare__check"><img src="./assets/pricing/desktop/check.svg" alt="" class="compare__icon" aria-hidden="true"></span></td>
+							<td><span class="compare__check"><img src="./assets/pricing/desktop/check.svg" alt="" class="compare__icon" aria-hidden="true"></span></td>
+						</tr>
+						<tr>
+							<td class="compare__feature">Customize Metadata</td>
+							<td><span class="compare__dash">–</span></td>
+							<td><span class="compare__check"><img src="./assets/pricing/desktop/check.svg" alt="" class="compare__icon" aria-hidden="true"></span></td>
+							<td><span class="compare__check"><img src="./assets/pricing/desktop/check.svg" alt="" class="compare__icon" aria-hidden="true"></span></td>
+						</tr>
+						<tr>
+							<td class="compare__feature">Advanced Metrics</td>
+							<td><span class="compare__dash">–</span></td>
+							<td><span class="compare__dash">–</span></td>
+							<td><span class="compare__check"><img src="./assets/pricing/desktop/check.svg" alt="" class="compare__icon" aria-hidden="true"></span></td>
+						</tr>
+						<tr>
+							<td class="compare__feature">Photo Downloads</td>
+							<td><span class="compare__dash">–</span></td>
+							<td><span class="compare__dash">–</span></td>
+							<td><span class="compare__check"><img src="./assets/pricing/desktop/check.svg" alt="" class="compare__icon" aria-hidden="true"></span></td>
+						</tr>
+						<tr>
+							<td class="compare__feature">Search Engine Indexing</td>
+							<td><span class="compare__dash">–</span></td>
+							<td><span class="compare__dash">–</span></td>
+							<td><span class="compare__check"><img src="./assets/pricing/desktop/check.svg" alt="" class="compare__icon" aria-hidden="true"></span></td>
+						</tr>
+						<tr>
+							<td class="compare__feature">Custom Analytics</td>
+							<td><span class="compare__dash">–</span></td>
+							<td><span class="compare__dash">–</span></td>
+							<td><span class="compare__check"><img src="./assets/pricing/desktop/check.svg" alt="" class="compare__icon" aria-hidden="true"></span></td>
+						</tr>
+					</tbody>
+				</table>
+			</section>
+
+			<section class="beta">
+				<div class="beta__inner">
+					<div class="beta__content">
+						<p class="beta__text">We're in Beta. Get your invite today!</p>
+						<a href="#" class="beta__cta">
+							Get an invite
+							<img src="./assets/shared/desktop/arrow.svg" alt="" aria-hidden="true">
+						</a>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<footer class="footer">
+			<div class="footer__brand">
+				<img src="./assets/shared/desktop/logo-white.svg" alt="Photosnap" class="footer__logo">
+				<div class="footer__social">
+					<a href="#" class="footer__social-link">
+						<img src="./assets/shared/desktop/facebook.svg" alt="Facebook" class="footer__social-icon">
+					</a>
+					<a href="#" class="footer__social-link">
+						<img src="./assets/shared/desktop/youtube.svg" alt="YouTube" class="footer__social-icon">
+					</a>
+					<a href="#" class="footer__social-link">
+						<img src="./assets/shared/desktop/twitter.svg" alt="Twitter" class="footer__social-icon">
+					</a>
+					<a href="#" class="footer__social-link">
+						<img src="./assets/shared/desktop/pinterest.svg" alt="Pinterest" class="footer__social-icon">
+					</a>
+					<a href="#" class="footer__social-link">
+						<img src="./assets/shared/desktop/instagram.svg" alt="Instagram" class="footer__social-icon">
+					</a>
+				</div>
+			</div>
+
+			<nav class="footer__nav">
+				<ul>
+					<li><a href="index.html" class="footer__nav-link">Home</a></li>
+					<li><a href="stories.html" class="footer__nav-link">Stories</a></li>
+					<li><a href="features.html" class="footer__nav-link">Features</a></li>
+					<li><a href="pricing.html" class="footer__nav-link">Pricing</a></li>
+				</ul>
+			</nav>
+
+			<div class="footer__info">
+				<a href="#" class="footer__cta">
+					Get an invite
+					<img src="./assets/shared/desktop/arrow.svg" alt="" aria-hidden="true">
+				</a>
+				<p class="footer__copyright">
+					Copyright 2019. All Rights Reserved
+				</p>
+			</div>
+		</footer>
+
+	</body>
+</html>

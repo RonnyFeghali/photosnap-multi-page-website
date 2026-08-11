@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+		<link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
+		<link rel="stylesheet" href="./css/main.css">
+		<script defer src="./scripts/script.js"></script>
+
+		<title>Frontend Mentor | Photosnap Website Challenge</title>
+	</head>
+	<body>
+
+		<header class="header-wrapper">
+			<div class="header-content">
+				<a href="index.html">
+					<img src="./assets/shared/desktop/logo.svg" alt="Logo" class="logo">
+				</a>
+				<img src="./assets/shared/mobile/menu.svg" alt="Menu" class="menu-icon">
+				<img src="./assets/shared/mobile/close.svg" alt="Close" class="close-icon">
+			</div>
+
+			<nav class="nav">
+				<ul>
+					<li><a href="stories.html">Stories</a></li>
+					<li><a href="features.html" class="active-link">Features</a></li>
+					<li><a href="pricing.html">Pricing</a></li>
+				</ul>
+				<div class="divider"></div>
+				<a href="#" class="get-invite-button">Get an invite</a>
+			</nav>
+		</header>
+
+		<main class="main">
+
+			<section class="feature feature--hero feature--reverse">
+				<div class="feature__image">
+					<picture>
+						<source media="(min-width: 1440px)" srcset="./assets/features/desktop/hero.jpg">
+						<source media="(min-width: 768px)" srcset="./assets/features/tablet/hero.jpg">
+						<img src="./assets/features/mobile/hero.jpg" alt="Features hero image">
+					</picture>
+				</div>
+				<div class="feature__content feature__content--dark">
+					<div class="feature__gradient-bar"></div>
+					<h1>Features</h1>
+					<p>We make sure all of our features are designed to be loved by every aspiring and even
+						professional photographers who want to share their stories.</p>
+				</div>
+			</section>
+
+			<section class="features features--page">
+				<div class="feature-card">
+					<img src="./assets/features/desktop/responsive.svg" alt="" class="feature-card__icon">
+					<h2 class="feature-card__title">100% Responsive</h2>
+					<p class="feature-card__text">
+						No matter which the device you're on, our site is fully responsive and stories
+						look beautiful on any screen.
+					</p>
+				</div>
+				<div class="feature-card">
+					<img src="./assets/features/desktop/no-limit.svg" alt="" class="feature-card__icon">
+					<h2 class="feature-card__title">No Photo Upload Limit</h2>
+					<p class="feature-card__text">
+						Our tool has no limits on uploads or bandwidth. Freely upload in bulk and share
+						all of your stories in one go.
+					</p>
+				</div>
+				<div class="feature-card">
+					<img src="./assets/features/desktop/embed.svg" alt="" class="feature-card__icon">
+					<h2 class="feature-card__title">Available to Embed</h2>
+					<p class="feature-card__text">
+						Embed Tweets, Facebook posts, Instagram media, Vimeo or YouTube videos, Google
+						Maps, and more.
+					</p>
+				</div>
+				<div class="feature-card">
+					<img src="./assets/features/desktop/custom-domain.svg" alt="" class="feature-card__icon">
+					<h2 class="feature-card__title">Custom Domain</h2>
+					<p class="feature-card__text">
+						With Photosnap subscriptions you can host your stories on your own domain. You can
+						also remove our branding!
+					</p>
+				</div>
+				<div class="feature-card">
+					<img src="./assets/features/desktop/boost-exposure.svg" alt="" class="feature-card__icon">
+					<h2 class="feature-card__title">Boost Your Exposure</h2>
+					<p class="feature-card__text">
+						Users that viewed your story or gallery can easily get notified of new and featured
+						stories with our built in mailing list.
+					</p>
+				</div>
+				<div class="feature-card">
+					<img src="./assets/features/desktop/drag-drop.svg" alt="" class="feature-card__icon">
+					<h2 class="feature-card__title">Drag &amp; Drop Image</h2>
+					<p class="feature-card__text">
+						Easily drag and drop your image and get beautiful shots everytime. No over the top
+						tooling to add friction to creating stories.
+					</p>
+				</div>
+			</section>
+
+			<section class="beta">
+				<div class="beta__inner">
+					<div class="beta__content">
+						<p class="beta__text">We're in Beta. Get your invite today!</p>
+						<a href="#" class="beta__cta">
+							Get an invite
+							<img src="./assets/shared/desktop/arrow.svg" alt="" aria-hidden="true">
+						</a>
+					</div>
+				</div>
+			</section>
+
+		</main>
+
+		<footer class="footer">
+			<div class="footer__brand">
+				<img src="./assets/shared/desktop/logo-white.svg" alt="Photosnap" class="footer__logo">
+				<div class="footer__social">
+					<a href="#" class="footer__social-link">
+						<img src="./assets/shared/desktop/facebook.svg" alt="Facebook" class="footer__social-icon">
+					</a>
+					<a href="#" class="footer__social-link">
+						<img src="./assets/shared/desktop/youtube.svg" alt="YouTube" class="footer__social-icon">
+					</a>
+					<a href="#" class="footer__social-link">
+						<img src="./assets/shared/desktop/twitter.svg" alt="Twitter" class="footer__social-icon">
+					</a>
+					<a href="#" class="footer__social-link">
+						<img src="./assets/shared/desktop/pinterest.svg" alt="Pinterest" class="footer__social-icon">
+					</a>
+					<a href="#" class="footer__social-link">
+						<img src="./assets/shared/desktop/instagram.svg" alt="Instagram" class="footer__social-icon">
+					</a>
+				</div>
+			</div>
+
+			<nav class="footer__nav">
+				<ul>
+					<li><a href="index.html" class="footer__nav-link">Home</a></li>
+					<li><a href="stories.html" class="footer__nav-link">Stories</a></li>
+					<li><a href="features.html" class="footer__nav-link">Features</a></li>
+					<li><a href="pricing.html" class="footer__nav-link">Pricing</a></li>
+				</ul>
+			</nav>
+
+			<div class="footer__info">
+				<a href="#" class="footer__cta">
+					Get an invite
+					<img src="./assets/shared/desktop/arrow.svg" alt="" aria-hidden="true">
+				</a>
+				<p class="footer__copyright">
+					Copyright 2019. All Rights Reserved
+				</p>
+			</div>
+		</footer>
+
+	</body>
+</html>

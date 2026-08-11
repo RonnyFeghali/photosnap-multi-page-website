@@ -1,0 +1,376 @@
+/* ==========================================================================
+   Pricing toggle
+   ========================================================================== */
+
+.pricing {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 3em;
+}
+
+.pricing__toggle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1em;
+}
+
+.pricing__toggle-label {
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+.bold {
+    font-weight: 700;
+}
+
+.pricing__switch {
+    position: relative;
+    display: inline-block;
+    width: 55px;
+    height: 26px;
+}
+
+.pricing__switch-input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.pricing__switch-track {
+    position: absolute;
+    inset: 0;
+    border-radius: 22px;
+    background-color: rgb(163, 163, 163);
+    cursor: pointer;
+    transition: background-color 0.4s;
+}
+
+.pricing__switch-track::before {
+    content: '';
+    position: absolute;
+    left: 4px;
+    bottom: 2px;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background-color: rgb(23, 23, 23);
+    transition: transform 0.4s, background-color 0.4s;
+}
+
+.pricing__switch-input:checked + .pricing__switch-track {
+    background-color: rgb(17, 17, 17);
+}
+
+.pricing__switch-input:checked + .pricing__switch-track::before {
+    transform: translateX(26px);
+    background-color: rgb(255, 255, 255);
+}
+
+
+/* ==========================================================================
+   Pricing cards
+   ========================================================================== */
+
+.pricing-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+    margin-top: 2.5em;
+}
+
+.pricing-cards--monthly .pricing-card__price--yearly,
+.pricing-cards--yearly .pricing-card__price--monthly {
+    display: none;
+}
+
+.pricing-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 250px;
+    height: 350px;
+    gap: 1em;
+    margin-inline: auto;
+    padding: 2em 1em;
+    background-color: rgb(245, 245, 245);
+}
+
+.pricing-card--featured {
+    background-color: rgb(17, 17, 17);
+}
+
+.pricing-card__gradient-bar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background: var(--gradient-accent);
+}
+
+.pricing-card__title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    color: rgb(23, 23, 23);
+}
+
+.pricing-card__text {
+    font-size: 0.85rem;
+    font-weight: 400;
+    line-height: 1.5;
+    text-align: center;
+    color: rgb(68, 68, 68);
+}
+
+.pricing-card__price {
+    margin-top: 1em;
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.pricing-card__period {
+    font-size: 0.85rem;
+    font-weight: 400;
+    color: rgb(23, 23, 23);
+}
+
+.pricing-card__cta {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: 40px;
+    font-size: 0.9rem;
+    font-weight: 400;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: rgb(245, 245, 245);
+    background-color: rgb(17, 17, 17);
+    transition: opacity 0.3s ease;
+}
+
+.pricing-card__cta:hover {
+    opacity: 0.7;
+}
+
+/* Featured (Pro) card overrides */
+.pricing-card--featured .pricing-card__title,
+.pricing-card--featured .pricing-card__price {
+    color: rgb(245, 245, 245);
+}
+
+.pricing-card--featured .pricing-card__text,
+.pricing-card--featured .pricing-card__period {
+    color: rgb(191, 191, 191);
+}
+
+.pricing-card--featured .pricing-card__cta {
+    color: rgb(17, 17, 17);
+    background-color: rgb(245, 245, 245);
+}
+
+.pricing-card--featured .pricing-card__cta:hover {
+    opacity: 0.8;
+}
+
+
+/* ==========================================================================
+   Compare table
+   ========================================================================== */
+
+.compare {
+    display: flex;
+    flex-direction: column;
+    padding: 1em;
+    margin-top: 3em;
+}
+
+.compare__title {
+    margin-bottom: 1.5em;
+    font-size: 1.2rem;
+    font-weight: 400;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.compare__table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.compare__table td,
+.compare__table th {
+    padding: 0.2em 0.5em;
+    text-align: center;
+}
+
+.compare__table tbody tr:nth-child(even) {
+    background-color: rgb(237, 237, 237);
+}
+
+.compare__plan {
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    padding-inline: 0.5em;
+}
+
+.compare__table .compare__feature {
+    padding: 0;
+    font-size: 0.7rem;
+    text-align: left;
+}
+
+.compare__icon {
+    width: 12px;
+}
+
+
+/* ==========================================================================
+   Media queries — tablet (768px+)
+   ========================================================================== */
+
+@media (min-width: 768px) {
+
+    /* Pricing cards — stacked column, horizontal card interior */
+    .pricing-card {
+        position: relative;
+        display: grid;
+        grid-template-columns: 1fr auto;
+        grid-template-areas:
+            "title price"
+            "text price"
+            "cta cta";
+        gap: 1.5em;
+        width: 500px;
+        height: 250px;
+    }
+
+    .pricing-card__title {
+        grid-area: title;
+    }
+
+    .pricing-card__text {
+        grid-area: text;
+        text-align: left;
+        text-wrap: balance;
+    }
+
+    .pricing-card__price {
+        grid-area: price;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        margin-top: 0;
+        margin-bottom: auto;
+    }
+
+    .pricing-card__amount {
+        width: 120px;
+    }
+
+    .pricing-card__period {
+        display: block;
+    }
+
+    .pricing-card__cta {
+        grid-area: cta;
+    }
+
+    /* Compare table */
+    .compare {
+        width: 540px;
+        margin: 4em auto;
+    }
+
+    .compare__title {
+        margin-bottom: 0.5em;
+    }
+
+    .compare__table .compare__feature {
+        padding: 0.5em 0;
+        font-size: 0.8rem;
+        text-align: left;
+    }
+
+}
+
+@media (min-width: 1440px) {
+
+    .pricing-cards {
+        flex-direction: row;
+        align-items: center;
+        width: 850px;
+        margin: 2em auto;
+    }
+
+    .pricing-card {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 250px;
+        height: 350px;
+        gap: 1em;
+        padding: 2em 1em;
+    }
+
+    .pricing-card--featured {
+        width: 260px;
+        height: 370px;
+        background-color: rgb(17, 17, 17);
+    }
+
+    .pricing-card__price {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .pricing-card__text {
+        text-align: center;
+    }
+
+    .pricing-card__amount {
+        width: 130px;
+    }
+
+    .pricing-card__period {
+        display: block;
+        font-size: 1rem;
+    }
+
+    /* Compare table */
+    .compare {
+        width: 850px;
+        margin: 4em auto;
+    }
+
+    .compare__title {
+        margin-bottom: 0.5em;
+    }
+
+    .compare__plan {
+        font-size: 1rem;
+    }
+
+    .compare__table .compare__feature {
+        padding: 0.7em 0;
+        font-size: 0.9rem;
+    }
+
+    .compare__icon {
+        width: 15px;
+    }
+
+    .compare__title {
+        font-size: 1.5rem;
+    }
+}

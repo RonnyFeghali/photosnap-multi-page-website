@@ -1,0 +1,93 @@
+{
+	"plans": [
+		{
+			"name": "Basic",
+			"description": "Includes basic usage of our platform. Recommended for new and aspiring photographers.",
+			"monthly": {
+				"amount": "$19.00",
+				"period": "per month"
+			},
+			"yearly": {
+				"amount": "$190.00",
+				"period": "per year"
+			},
+			"featured": false
+		},
+		{
+			"name": "Pro",
+			"description": "More advanced features available. Recommended for photography veterans and professionals.",
+			"monthly": {
+				"amount": "$39.00",
+				"period": "per month"
+			},
+			"yearly": {
+				"amount": "$390.00",
+				"period": "per year"
+			},
+			"featured": true
+		},
+		{
+			"name": "Business",
+			"description": "Additional features available such as more detailed metrics. Recommended for business owners.",
+			"monthly": {
+				"amount": "$99.00",
+				"period": "per month"
+			},
+			"yearly": {
+				"amount": "$990.00",
+				"period": "per year"
+			},
+			"featured": false
+		}
+	],
+	"comparison": [
+		{
+			"name": "Unlimited Story Posting",
+			"basic": true,
+			"pro": true,
+			"business": true
+		},
+		{
+			"name": "Unlimited Photo Upload",
+			"basic": false,
+			"pro": true,
+			"business": true
+		},
+		{
+			"name": "Embedding Custom Content",
+			"basic": false,
+			"pro": true,
+			"business": true
+		},
+		{
+			"name": "Customize Metadata",
+			"basic": false,
+			"pro": true,
+			"business": true
+		},
+		{
+			"name": "Advanced Metrics",
+			"basic": false,
+			"pro": false,
+			"business": true
+		},
+		{
+			"name": "Photo Downloads",
+			"basic": false,
+			"pro": false,
+			"business": true
+		},
+		{
+			"name": "Search Engine Indexing",
+			"basic": false,
+			"pro": false,
+			"business": true
+		},
+		{
+			"name": "Custom Analytics",
+			"basic": false,
+			"pro": false,
+			"business": true
+		}
+	]
+}

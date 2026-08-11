@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+		<link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
+		<link rel="stylesheet" href="./css/main.css">
+		<script defer src="./scripts/script.js"></script>
+		<title>Frontend Mentor | Photosnap Website Challenge</title>
+	</head>
+	<body>
+
+		<header class="header-wrapper">
+			<div class="header-content">
+				<a href="index.html">
+					<img src="./assets/shared/desktop/logo.svg" alt="Logo" class="logo">
+				</a>
+				<img src="./assets/shared/mobile/menu.svg" alt="Menu" class="menu-icon">
+				<img src="./assets/shared/mobile/close.svg" alt="Close" class="close-icon">
+			</div>
+
+			<nav class="nav">
+				<ul>
+					<li><a href="stories.html">Stories</a></li>
+					<li><a href="features.html">Features</a></li>
+					<li><a href="pricing.html">Pricing</a></li>
+				</ul>
+				<div class="divider"></div>
+				<a href="#" class="get-invite-button">Get an invite</a>
+			</nav>
+		</header>
+
+		<main class="main">
+
+			<section class="feature feature--hero feature--reverse">
+				<div class="feature__image">
+					<picture>
+						<source media="(min-width: 1440px)" srcset="./assets/home/desktop/create-and-share.jpg">
+						<source media="(min-width: 768px)" srcset="./assets/home/tablet/create-and-share.jpg">
+						<img src="./assets/home/mobile/create-and-share.jpg" alt="Photo of a man standing on a dock">
+					</picture>
+				</div>
+				<div class="feature__content feature__content--dark">
+					<div class="feature__gradient-bar"></div>
+					<h1>Create and share your photo Stories</h1>
+					<p>Photosnap is a platform for photographers and visual storytellers. We make it
+					easy to share photos, tell stories and connect with others.</p>
+					<a href="#" class="feature__link">
+						Get an invite
+						<img src="./assets/shared/desktop/arrow.svg" alt="" aria-hidden="true">
+					</a>
+				</div>
+			</section>
+
+			<section class="feature">
+				<div class="feature__image">
+					<picture>
+						<source media="(min-width: 1440px)" srcset="./assets/home/desktop/beautiful-stories.jpg">
+						<source media="(min-width: 768px)" srcset="./assets/home/tablet/beautiful-stories.jpg">
+						<img src="./assets/home/mobile/beautiful-stories.jpg" alt="Laptop on a desk">
+					</picture>
+				</div>
+				<div class="feature__content">
+					<h2>Beautiful stories every time</h2>
+					<p>We provide design templates to ensure your stories look terrific. Easily add
+					photos, text, embed maps and media from other networks. Then share your story
+					with everyone.</p>
+					<a href="stories.html" class="feature__link">
+						View the stories
+						<img src="./assets/shared/desktop/arrow.svg" alt="" aria-hidden="true">
+					</a>
+				</div>
+			</section>
+
+			<section class="feature feature--reverse">
+				<div class="feature__image">
+					<picture>
+						<source media="(min-width: 1440px)" srcset="./assets/home/desktop/designed-for-everyone.jpg">
+						<source media="(min-width: 768px)" srcset="./assets/home/tablet/designed-for-everyone.jpg">
+						<img src="./assets/home/mobile/designed-for-everyone.jpg" alt="Photo of a man holding a camera">
+					</picture>
+				</div>
+				<div class="feature__content">
+					<h2>Designed for everyone</h2>
+					<p>Photosnap can help you create stories that resonate with your audience. Our
+					tool is designed for photographers of all levels, brands, businesses you name it.</p>
+					<a href="stories.html" class="feature__link">
+						View the stories
+						<img src="./assets/shared/desktop/arrow.svg" alt="" aria-hidden="true">
+					</a>
+				</div>
+			</section>
+
+			<section class="stories">
+				<a href="#" class="story">
+					<picture>
+						<source media="(min-width: 1440px)" srcset="./assets/stories/desktop/mountains.jpg">
+						<source media="(min-width: 768px)" srcset="./assets/stories/mobile/mountains.jpg">
+						<img src="./assets/stories/mobile/mountains.jpg" alt="Image of a mountain with clouds" class="story__image">
+					</picture>
+					<div class="story__content">
+						<h2 class="story__title">The Mountains</h2>
+						<p class="story__author">by John Appleseed</p>
+						<div class="story__divider"></div>
+						<span class="story__link">Read story
+							<img src="./assets/shared/desktop/arrow.svg" alt="" aria-hidden="true">
+						</span>
+					</div>
+				</a>
+
+				<a href="#" class="story">
+					<picture>
+						<source media="(min-width: 1440px)" srcset="./assets/stories/desktop/cityscapes.jpg">
+						<source media="(min-width: 768px)" srcset="./assets/stories/mobile/cityscapes.jpg">
+						<img src="./assets/stories/mobile/cityscapes.jpg" alt="Picture of skyscrapers and sunset" class="story__image">
+					</picture>
+					<div class="story__content">
+						<h2 class="story__title">Sunset Cityscapes</h2>
+						<p class="story__author">by Benjamin Cruz</p>
+						<div class="story__divider"></div>
+						<span class="story__link">Read story
+							<img src="./assets/shared/desktop/arrow.svg" alt="" aria-hidden="true">
+						</span>
+					</div>
+				</a>
+
+				<a href="#" class="story">
+					<picture>
+						<source media="(min-width: 1440px)" srcset="./assets/stories/desktop/18-days-voyage.jpg">
+						<source media="(min-width: 768px)" srcset="./assets/stories/mobile/18-days-voyage.jpg">
+						<img src="./assets/stories/mobile/18-days-voyage.jpg" alt="Picture of man walking with backpack under the sunset" class="story__image">
+					</picture>
+					<div class="story__content">
+						<h2 class="story__title">18 Days Voyage</h2>
+						<p class="story__author">by Alexei Borodin</p>
+						<div class="story__divider"></div>
+						<span class="story__link">Read story
+							<img src="./assets/shared/desktop/arrow.svg" alt="" aria-hidden="true">
+						</span>
+					</div>
+				</a>
+
+				<a href="#" class="story">
+					<picture>
+						<source media="(min-width: 1440px)" srcset="./assets/stories/desktop/architecturals.jpg">
+						<source media="(min-width: 768px)" srcset="./assets/stories/mobile/architecturals.jpg">
+						<img src="./assets/stories/mobile/architecturals.jpg" alt="Image of architecturals" class="story__image">
+					</picture>
+					<div class="story__content">
+						<h2 class="story__title">Architecturals</h2>
+						<p class="story__author">by Samantha Brooke</p>
+						<div class="story__divider"></div>
+						<span class="story__link">Read story
+							<img src="./assets/shared/desktop/arrow.svg" alt="" aria-hidden="true">
+						</span>
+					</div>
+				</a>
+			</section>
+
+			<section class="features">
+				<div class="feature-card">
+					<img src="./assets/features/desktop/responsive.svg" alt="" class="feature-card__icon">
+					<h2 class="feature-card__title">100% Responsive</h2>
+					<p class="feature-card__text">
+						No matter which the device you’re on, our site is fully responsive and stories 
+						look beautiful on any screen.
+					</p>
+				</div>
+				<div class="feature-card">
+					<img src="./assets/features/desktop/no-limit.svg" alt="" class="feature-card__icon">
+					<h2 class="feature-card__title">No Photo Upload Limit</h2>
+					<p class="feature-card__text">
+						Our tool has no limits on uploads or bandwidth. Freely upload in bulk and 
+						share all of your stories in one go.
+					</p>
+				</div>
+				<div class="feature-card">
+					<img src="./assets/features/desktop/embed.svg" alt="" class="feature-card__icon">
+					<h2 class="feature-card__title">Available to Embed</h2>
+					<p class="feature-card__text">
+						Embed Tweets, Facebook posts, Instagram media, Vimeo or YouTube videos, 
+						Google Maps, and more. 
+					</p>
+				</div>
+			</section>
+
+		</main>
+		
+		<footer class="footer">
+			<div class="footer__brand">
+				<img src="./assets/shared/desktop/logo-white.svg" alt="Photosnap" class="footer__logo">
+				<div class="footer__social">
+					<a href="#" class="footer__social-link">
+						<img src="./assets/shared/desktop/facebook.svg" alt="Facebook" class="footer__social-icon">
+					</a>
+					<a href="#" class="footer__social-link">
+						<img src="./assets/shared/desktop/youtube.svg" alt="YouTube" class="footer__social-icon">
+					</a>
+					<a href="#" class="footer__social-link">
+						<img src="./assets/shared/desktop/twitter.svg" alt="Twitter" class="footer__social-icon">
+					</a>
+					<a href="#" class="footer__social-link">
+						<img src="./assets/shared/desktop/pinterest.svg" alt="Pinterest" class="footer__social-icon">
+					</a>
+					<a href="#" class="footer__social-link">
+						<img src="./assets/shared/desktop/instagram.svg" alt="Instagram" class="footer__social-icon">
+					</a>
+				</div>
+			</div>
+
+			<nav class="footer__nav">
+				<ul>
+					<li><a href="index.html" class="footer__nav-link">Home</a></li>
+					<li><a href="stories.html" class="footer__nav-link">Stories</a></li>
+					<li><a href="features.html" class="footer__nav-link">Features</a></li>
+					<li><a href="pricing.html" class="footer__nav-link">Pricing</a></li>
+				</ul>
+			</nav>
+
+			<div class="footer__info">
+				<a href="#" class="footer__cta">
+					Get an invite
+					<img src="./assets/shared/desktop/arrow.svg" alt="" aria-hidden="true">
+				</a>
+				<p class="footer__copyright">
+					Copyright 2019. All Rights Reserved
+				</p>
+			</div>
+		</footer>
+
+	</body>
+</html>
